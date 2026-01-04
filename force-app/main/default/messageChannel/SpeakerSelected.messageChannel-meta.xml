@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Speaker Selected</masterLabel>
+    <isExposed>true</isExposed>
+    <description>Used to pass selected speaker from list to booking component</description>
+</LightningMessageChannel>
